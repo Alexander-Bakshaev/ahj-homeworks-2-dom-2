@@ -16,7 +16,7 @@ function generateTable(data) {
       <td>imdb: ${movie.imdb.toFixed(2)}</td>
     `;
 
-    tableBody.appendChild(row);
+    tableBody.append(row);
   });
 }
 

@@ -25,7 +25,7 @@ function sortTable(data, field, ascending = true) {
 
     if (currentRowPosition !== index) {
       const referenceRow = tableBody.children[index];
-      tableBody.insertBefore(row, referenceRow);
+      referenceRow.before(row);
     }
   });
 }

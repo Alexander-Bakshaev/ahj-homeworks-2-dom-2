@@ -16,7 +16,7 @@ function updateArrow(field, ascending) {
   arrow.className = 'arrow';
   arrow.innerHTML = '▲';
   arrow.classList.add(ascending ? 'up' : 'down');
-  th.appendChild(arrow);
+  th.append(arrow);
 }
 
 export default updateArrow;
